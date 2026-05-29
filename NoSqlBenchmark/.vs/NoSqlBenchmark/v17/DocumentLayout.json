@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|d:\\projects\\github\\nosql\\nosqlbenchmark\\database\\ravendbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|solutionrelative:database\\ravendbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|d:\\projects\\github\\nosql\\nosqlbenchmark\\database\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|solutionrelative:database\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|d:\\projects\\github\\nosql\\nosqlbenchmark\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|d:\\projects\\github\\nosql\\nosqlbenchmark\\generators\\datagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|solutionrelative:generators\\datagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|d:\\projects\\github\\nosql\\nosqlbenchmark\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|solutionrelative:models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|d:\\projects\\github\\nosql\\nosqlbenchmark\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|solutionrelative:models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RavenDbService.cs",
+              "DocumentMoniker": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Database\\RavenDbService.cs",
+              "RelativeDocumentMoniker": "Database\\RavenDbService.cs",
+              "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Database\\RavenDbService.cs",
+              "RelativeToolTip": "Database\\RavenDbService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T11:35:19.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MongoDbService.cs",
+              "DocumentMoniker": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Database\\MongoDbService.cs",
+              "RelativeDocumentMoniker": "Database\\MongoDbService.cs",
+              "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Database\\MongoDbService.cs",
+              "RelativeToolTip": "Database\\MongoDbService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T11:34:46.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataGenerator.cs",
+              "DocumentMoniker": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Generators\\DataGenerator.cs",
+              "RelativeDocumentMoniker": "Generators\\DataGenerator.cs",
+              "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Generators\\DataGenerator.cs",
+              "RelativeToolTip": "Generators\\DataGenerator.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T11:20:20.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Models\\UserProfile.cs",
+              "RelativeDocumentMoniker": "Models\\UserProfile.cs",
+              "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Models\\UserProfile.cs",
+              "RelativeToolTip": "Models\\UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T11:16:53.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Models\\Address.cs",
+              "RelativeDocumentMoniker": "Models\\Address.cs",
+              "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Models\\Address.cs",
+              "RelativeToolTip": "Models\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T11:15:54.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T11:12:19.751Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

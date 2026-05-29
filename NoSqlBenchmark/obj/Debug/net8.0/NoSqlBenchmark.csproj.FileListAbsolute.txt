@@ -1,0 +1,17 @@
+D:\projects\GitHub\NoSql\NoSqlBenchmark\bin\Debug\net8.0\NoSqlBenchmark.exe
+D:\projects\GitHub\NoSql\NoSqlBenchmark\bin\Debug\net8.0\NoSqlBenchmark.deps.json
+D:\projects\GitHub\NoSql\NoSqlBenchmark\bin\Debug\net8.0\NoSqlBenchmark.runtimeconfig.json
+D:\projects\GitHub\NoSql\NoSqlBenchmark\bin\Debug\net8.0\NoSqlBenchmark.dll
+D:\projects\GitHub\NoSql\NoSqlBenchmark\bin\Debug\net8.0\NoSqlBenchmark.pdb
+D:\projects\GitHub\NoSql\NoSqlBenchmark\bin\Debug\net8.0\Bogus.dll
+D:\projects\GitHub\NoSql\NoSqlBenchmark\obj\Debug\net8.0\NoSqlBenchmark.csproj.AssemblyReference.cache
+D:\projects\GitHub\NoSql\NoSqlBenchmark\obj\Debug\net8.0\NoSqlBenchmark.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\GitHub\NoSql\NoSqlBenchmark\obj\Debug\net8.0\NoSqlBenchmark.AssemblyInfoInputs.cache
+D:\projects\GitHub\NoSql\NoSqlBenchmark\obj\Debug\net8.0\NoSqlBenchmark.AssemblyInfo.cs
+D:\projects\GitHub\NoSql\NoSqlBenchmark\obj\Debug\net8.0\NoSqlBenchmark.csproj.CoreCompileInputs.cache
+D:\projects\GitHub\NoSql\NoSqlBenchmark\obj\Debug\net8.0\NoSqlBen.857C2FDF.Up2Date
+D:\projects\GitHub\NoSql\NoSqlBenchmark\obj\Debug\net8.0\NoSqlBenchmark.dll
+D:\projects\GitHub\NoSql\NoSqlBenchmark\obj\Debug\net8.0\refint\NoSqlBenchmark.dll
+D:\projects\GitHub\NoSql\NoSqlBenchmark\obj\Debug\net8.0\NoSqlBenchmark.pdb
+D:\projects\GitHub\NoSql\NoSqlBenchmark\obj\Debug\net8.0\NoSqlBenchmark.genruntimeconfig.cache
+D:\projects\GitHub\NoSql\NoSqlBenchmark\obj\Debug\net8.0\ref\NoSqlBenchmark.dll
