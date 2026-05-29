@@ -21,7 +21,7 @@ public class DataGenerator
 
         // Налаштовуємо генератор користувачів
         var userFaker = new Faker<UserProfile>()
-            .RuleFor(u => u.Id, f => Guid.NewGuid())
+            .RuleFor(u => u.Id, f => Guid.NewGuid().ToString())
             .RuleFor(u => u.FirstName, f => f.Name.FirstName())
             .RuleFor(u => u.LastName, f => f.Name.LastName())
             .RuleFor(u => u.Email, (f, u) => f.Internet.Email(u.FirstName, u.LastName))

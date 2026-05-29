@@ -1,0 +1,25 @@
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: mongo_benchmark
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  ravendb:
+    image: ravendb/ravendb:latest
+    container_name: raven_benchmark
+    environment:
+      - RAVEN_Setup_Mode=None
+      - RAVEN_License_Eula_Accepted=true
+      - RAVEN_Security_UnsecuredAccessAllowed=PublicNetwork
+    ports:
+      - "8080:8080"
+      - "38888:38888"
+    volumes:
+      - raven_data:/opt/RavenDB/Server/RavenData
+
+volumes:
+  mongo_data:
+  raven_data:

@@ -23,4 +23,14 @@ public class MongoDbService
         // Масовий запис усіх згенерованих даних
         await _usersCollection.InsertManyAsync(users);
     }
+
+    // Пошук за містом
+    public async Task<List<UserProfile>> SearchByCityAsync(string city)
+    {
+        // Створюємо фільтр: перевіряємо вкладене поле Location.City
+        var filter = Builders<UserProfile>.Filter.Eq(u => u.Location.City, city);
+
+        // Виконуємо пошук та перетворюємо результат у список
+        return await _usersCollection.Find(filter).ToListAsync();
+    }
 }

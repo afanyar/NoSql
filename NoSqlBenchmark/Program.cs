@@ -1,26 +1,45 @@
 ﻿using NoSqlBenchmark.Generators;
+using NoSqlBenchmark.Database;
+using System.Diagnostics; // Бібліотека для секундоміра
+using MongoDB.Bson;
+using MongoDB.Bson.Serialization;
+using MongoDB.Bson.Serialization.Serializers;
 
 namespace NoSqlBenchmark;
 
 class Program
 {
-    static void Main(string[] args)
+    // Робимо метод асинхронним, бо MongoDB використовує async/await
+    static async Task Main(string[] args)
     {
-        Console.WriteLine("Починаємо генерацію тестових даних...");
+        // Вказуємо MongoDB використовувати стандартний формат для Guid
+        //BsonSerializer.RegisterSerializer(new GuidSerializer(GuidRepresentation.Standard));
 
-        // Генеруємо поки що тільки 5 користувачів, щоб просто подивитись на результат
-        var testUsers = DataGenerator.GenerateUsers(5);
+        Console.WriteLine("1. Генеруємо 50 000 користувачів...");
+        var users = DataGenerator.GenerateUsers(50000);
+        Console.WriteLine("Дані згенеровано успішно!\n");
 
-        // Виводимо результат у консоль
-        foreach (var user in testUsers)
-        {
-            Console.WriteLine($"- {user.FirstName} {user.LastName}");
-            Console.WriteLine($"  Email: {user.Email}");
-            Console.WriteLine($"  City: {user.Location.City}, {user.Location.Street} str.");
-            Console.WriteLine(); // Порожній рядок для краси
-        }
+        // --- Тестуємо MongoDB ---
+        Console.WriteLine("2. Підключаємось до MongoDB...");
+        var mongoService = new MongoDbService();
+        var mongoStopwatch = Stopwatch.StartNew(); // Запускаємо секундомір
 
-        Console.WriteLine("Генерація успішна! Натисніть будь-яку клавішу...");
+        await mongoService.InsertUsersBulkAsync(users);
+
+        mongoStopwatch.Stop(); // Зупиняємо секундомір
+        Console.WriteLine($"[MongoDB] Масовий запис: {mongoStopwatch.ElapsedMilliseconds} мс\n");
+
+        // --- Тестуємо RavenDB ---
+        Console.WriteLine("3. Підключаємось до RavenDB...");
+        var ravenService = new RavenDbService();
+        var ravenStopwatch = Stopwatch.StartNew();
+
+        ravenService.InsertUsersBulk(users);
+
+        ravenStopwatch.Stop();
+        Console.WriteLine($"[RavenDB] Масовий запис: {ravenStopwatch.ElapsedMilliseconds} мс\n");
+
+        Console.WriteLine("Тестування завершено! Натисніть будь-яку клавішу...");
         Console.ReadKey();
     }
 }
