@@ -30,16 +30,4 @@ public class RavenDbService
         }
         // Коли блок using завершується, дані остаточно фіксуються в базі
     }
-
-    // Пошук за містом
-    public List<UserProfile> SearchByCity(string city)
-    {
-        // Відкриваємо сесію для читання даних
-        using var session = _store.OpenSession();
-
-        // Використовуємо звичайний LINQ для пошуку
-        return session.Query<UserProfile>()
-                      .Where(u => u.Location.City == city)
-                      .ToList();
-    }
 }
