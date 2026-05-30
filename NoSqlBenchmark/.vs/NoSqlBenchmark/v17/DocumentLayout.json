@@ -58,8 +58,7 @@
               "RelativeToolTip": "docker-compose.yml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-05-29T16:19:36.876Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-29T16:19:36.876Z"
             },
             {
               "$type": "Document",
@@ -69,10 +68,9 @@
               "RelativeDocumentMoniker": "Database\\RavenDbService.cs",
               "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Database\\RavenDbService.cs",
               "RelativeToolTip": "Database\\RavenDbService.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAqwCEAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAA8wCEAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:35:19.492Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-29T11:35:19.492Z"
             },
             {
               "$type": "Document",
@@ -84,8 +82,7 @@
               "RelativeToolTip": "Database\\MongoDbService.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:34:46.676Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-29T11:34:46.676Z"
             },
             {
               "$type": "Document",
@@ -97,8 +94,7 @@
               "RelativeToolTip": "Generators\\DataGenerator.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAqwBcAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:20:20.187Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-29T11:20:20.187Z"
             },
             {
               "$type": "Document",
@@ -110,8 +106,7 @@
               "RelativeToolTip": "Models\\UserProfile.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:16:53.038Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-29T11:16:53.038Z"
             },
             {
               "$type": "Document",
@@ -133,7 +128,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwCkAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-29T11:12:19.751Z",
               "EditorCaption": ""

@@ -1,45 +1,58 @@
-﻿using NoSqlBenchmark.Generators;
-using NoSqlBenchmark.Database;
-using System.Diagnostics; // Бібліотека для секундоміра
-using MongoDB.Bson;
-using MongoDB.Bson.Serialization;
-using MongoDB.Bson.Serialization.Serializers;
+﻿using NoSqlBenchmark.Database;
+using System.Diagnostics;
 
 namespace NoSqlBenchmark;
 
 class Program
 {
-    // Робимо метод асинхронним, бо MongoDB використовує async/await
     static async Task Main(string[] args)
     {
-        // Вказуємо MongoDB використовувати стандартний формат для Guid
-        //BsonSerializer.RegisterSerializer(new GuidSerializer(GuidRepresentation.Standard));
-
-        Console.WriteLine("1. Генеруємо 50 000 користувачів...");
+        // Ми більше не генеруємо і не записуємо нові дані, 
+        // адже вони вже збережені в базах з минулого запуску.
+        /*
+        Console.WriteLine("Generating 50,000 users...");
         var users = DataGenerator.GenerateUsers(50000);
-        Console.WriteLine("Дані згенеровано успішно!\n");
+        
+        var mongoInsertService = new MongoDbService();
+        await mongoInsertService.InsertUsersBulkAsync(users);
+        
+        var ravenInsertService = new RavenDbService();
+        ravenInsertService.InsertUsersBulk(users);
+        */
+
+        Console.WriteLine("--- Query Performance Test (Auto-Indexing) ---");
+
+        // Шукаємо місто "Port" (Bogus часто використовує це слово в англійських назвах)
+        string searchCity = "Port";
+        int iterations = 5; // Скільки разів виконати один і той самий запит
 
         // --- Тестуємо MongoDB ---
-        Console.WriteLine("2. Підключаємось до MongoDB...");
+        Console.WriteLine("\n[MongoDB] Starting search test...");
         var mongoService = new MongoDbService();
-        var mongoStopwatch = Stopwatch.StartNew(); // Запускаємо секундомір
 
-        await mongoService.InsertUsersBulkAsync(users);
+        for (int i = 1; i <= iterations; i++)
+        {
+            var sw = Stopwatch.StartNew();
+            var results = await mongoService.SearchByCityAsync(searchCity);
+            sw.Stop();
 
-        mongoStopwatch.Stop(); // Зупиняємо секундомір
-        Console.WriteLine($"[MongoDB] Масовий запис: {mongoStopwatch.ElapsedMilliseconds} мс\n");
+            Console.WriteLine($"Run {i}: {sw.ElapsedMilliseconds} ms (Found {results.Count} records)");
+        }
 
         // --- Тестуємо RavenDB ---
-        Console.WriteLine("3. Підключаємось до RavenDB...");
+        Console.WriteLine("\n[RavenDB] Starting search test...");
         var ravenService = new RavenDbService();
-        var ravenStopwatch = Stopwatch.StartNew();
 
-        ravenService.InsertUsersBulk(users);
+        for (int i = 1; i <= iterations; i++)
+        {
+            var sw = Stopwatch.StartNew();
+            var results = ravenService.SearchByCity(searchCity);
+            sw.Stop();
 
-        ravenStopwatch.Stop();
-        Console.WriteLine($"[RavenDB] Масовий запис: {ravenStopwatch.ElapsedMilliseconds} мс\n");
+            Console.WriteLine($"Run {i}: {sw.ElapsedMilliseconds} ms (Found {results.Count} records)");
+        }
 
-        Console.WriteLine("Тестування завершено! Натисніть будь-яку клавішу...");
+        Console.WriteLine("\nTest finished. Press any key to exit...");
         Console.ReadKey();
     }
 }
