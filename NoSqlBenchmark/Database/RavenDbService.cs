@@ -10,9 +10,16 @@ public class RavenDbService
     public RavenDbService()
     {
         // Налаштовуємо підключення до локальної RavenDB (стандартний порт 8080)
-        _store = new DocumentStore
+        /*_store = new DocumentStore
         {
             Urls = new[] { "http://localhost:8080" },
+            Database = "BenchmarkDb"
+        };*/
+
+        _store = new DocumentStore
+        {
+            // RavenDB має вбудовану балансування навантаження, тому ми даємо їй всі посилання
+            Urls = new[] { "http://localhost:8080", "http://localhost:8081", "http://localhost:8082" },
             Database = "BenchmarkDb"
         };
         _store.Initialize(); // Обов'язковий крок для RavenDB

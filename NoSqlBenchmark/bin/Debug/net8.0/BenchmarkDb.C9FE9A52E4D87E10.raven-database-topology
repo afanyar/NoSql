@@ -1,0 +1,1 @@
+{"Nodes":[{"Url":"http://raven3:8080","Database":"BenchmarkDb","ClusterTag":"C","ServerRole":"Member"},{"Url":"http://localhost:8080","Database":"BenchmarkDb","ClusterTag":"A","ServerRole":"Member"},{"Url":"http://raven2:8080","Database":"BenchmarkDb","ClusterTag":"B","ServerRole":"Member"}],"Promotables":[],"Etag":18,"PersistedAt":"2026-05-30T13:01:09.1747501+00:00"}

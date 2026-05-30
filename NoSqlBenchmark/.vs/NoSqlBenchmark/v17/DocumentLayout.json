@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|d:\\projects\\github\\nosql\\nosqlbenchmark\\database\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|solutionrelative:database\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|d:\\projects\\github\\nosql\\nosqlbenchmark\\database\\ravendbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|solutionrelative:database\\ravendbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|d:\\projects\\github\\nosql\\nosqlbenchmark\\database\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|solutionrelative:database\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|d:\\projects\\github\\nosql\\nosqlbenchmark\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,10 +27,6 @@
       "RelativeMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|solutionrelative:models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|d:\\projects\\github\\nosql\\nosqlbenchmark\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0E5064D3-F07B-46FE-89E9-CF09B972E16C}|NoSqlBenchmark.csproj|solutionrelative:models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -38,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,15 +50,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "docker-compose.yml",
               "DocumentMoniker": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\docker-compose.yml",
               "RelativeDocumentMoniker": "docker-compose.yml",
               "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\docker-compose.yml",
               "RelativeToolTip": "docker-compose.yml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACMAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
-              "WhenOpened": "2026-05-29T16:19:36.876Z"
+              "WhenOpened": "2026-05-29T16:19:36.876Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -68,39 +69,40 @@
               "RelativeDocumentMoniker": "Database\\RavenDbService.cs",
               "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Database\\RavenDbService.cs",
               "RelativeToolTip": "Database\\RavenDbService.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAmwB8AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwCcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-29T11:35:19.492Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MongoDbService.cs",
               "DocumentMoniker": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Database\\MongoDbService.cs",
               "RelativeDocumentMoniker": "Database\\MongoDbService.cs",
               "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Database\\MongoDbService.cs",
               "RelativeToolTip": "Database\\MongoDbService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwA8AAABkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-29T11:34:46.676Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "DataGenerator.cs",
               "DocumentMoniker": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Generators\\DataGenerator.cs",
               "RelativeDocumentMoniker": "Generators\\DataGenerator.cs",
               "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Generators\\DataGenerator.cs",
               "RelativeToolTip": "Generators\\DataGenerator.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBcAAAA/AAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:20:20.187Z"
+              "WhenOpened": "2026-05-29T11:20:20.187Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "UserProfile.cs",
               "DocumentMoniker": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Models\\UserProfile.cs",
               "RelativeDocumentMoniker": "Models\\UserProfile.cs",
@@ -108,7 +110,8 @@
               "RelativeToolTip": "Models\\UserProfile.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:16:53.038Z"
+              "WhenOpened": "2026-05-29T11:16:53.038Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -120,17 +123,18 @@
               "RelativeToolTip": "Models\\Address.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:15:54.759Z"
+              "WhenOpened": "2026-05-29T11:15:54.759Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "D:\\projects\\GitHub\\NoSql\\NoSqlBenchmark\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABgAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-29T11:12:19.751Z",
               "EditorCaption": ""

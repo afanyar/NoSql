@@ -1,25 +1,54 @@
 services:
-  mongodb:
+  mongo1:
     image: mongo:latest
-    container_name: mongo_benchmark
+    container_name: mongo1
+    command: ["--replSet", "rs0", "--bind_ip_all", "--port", "27017"]
     ports:
       - "27017:27017"
-    volumes:
-      - mongo_data:/data/db
 
-  ravendb:
+  mongo2:
+    image: mongo:latest
+    container_name: mongo2
+    command: ["--replSet", "rs0", "--bind_ip_all", "--port", "27018"]
+    ports:
+      - "27018:27018"
+
+  mongo3:
+    image: mongo:latest
+    container_name: mongo3
+    command: ["--replSet", "rs0", "--bind_ip_all", "--port", "27019"]
+    ports:
+      - "27019:27019"
+
+  raven1:
     image: ravendb/ravendb:latest
-    container_name: raven_benchmark
+    container_name: raven1
     environment:
       - RAVEN_Setup_Mode=None
       - RAVEN_License_Eula_Accepted=true
       - RAVEN_Security_UnsecuredAccessAllowed=PublicNetwork
+      - RAVEN_ServerUrl=http://raven1:8080
     ports:
       - "8080:8080"
-      - "38888:38888"
-    volumes:
-      - raven_data:/opt/RavenDB/Server/RavenData
 
-volumes:
-  mongo_data:
-  raven_data:
+  raven2:
+    image: ravendb/ravendb:latest
+    container_name: raven2
+    environment:
+      - RAVEN_Setup_Mode=None
+      - RAVEN_License_Eula_Accepted=true
+      - RAVEN_Security_UnsecuredAccessAllowed=PublicNetwork
+      - RAVEN_ServerUrl=http://raven2:8080
+    ports:
+      - "8081:8080"
+
+  raven3:
+    image: ravendb/ravendb:latest
+    container_name: raven3
+    environment:
+      - RAVEN_Setup_Mode=None
+      - RAVEN_License_Eula_Accepted=true
+      - RAVEN_Security_UnsecuredAccessAllowed=PublicNetwork
+      - RAVEN_ServerUrl=http://raven3:8080
+    ports:
+      - "8082:8080"

@@ -10,7 +10,10 @@ public class MongoDbService
     public MongoDbService()
     {
         // Підключаємось до локальної MongoDB (стандартний порт 27017)
-        var client = new MongoClient("mongodb://localhost:27017");
+        //var client = new MongoClient("mongodb://localhost:27017");
+
+        // Тепер ми перелічуємо всі три порти і вказуємо назву кластера replicaSet=rs0
+        var client = new MongoClient("mongodb://localhost:27017/?directConnection=true&w=majority");
         var database = client.GetDatabase("BenchmarkDb");
         _usersCollection = database.GetCollection<UserProfile>("Users");
     }

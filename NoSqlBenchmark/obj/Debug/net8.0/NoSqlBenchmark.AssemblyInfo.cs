@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NoSqlBenchmark")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+95eee50697a050269f7948e563232a0b8de89fd6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4c412a074874ef51361eac928cf8aa6e449ab36")]
 [assembly: System.Reflection.AssemblyProductAttribute("NoSqlBenchmark")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NoSqlBenchmark")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
