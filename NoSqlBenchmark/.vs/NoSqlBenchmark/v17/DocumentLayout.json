@@ -70,8 +70,7 @@
               "RelativeToolTip": "Database\\RavenDbService.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:35:19.492Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-29T11:35:19.492Z"
             },
             {
               "$type": "Document",
@@ -96,8 +95,7 @@
               "RelativeToolTip": "Generators\\DataGenerator.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAAwAEAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:20:20.187Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-29T11:20:20.187Z"
             },
             {
               "$type": "Document",
@@ -109,8 +107,7 @@
               "RelativeToolTip": "Models\\UserProfile.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:16:53.038Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-29T11:16:53.038Z"
             },
             {
               "$type": "Document",
@@ -122,8 +119,7 @@
               "RelativeToolTip": "Models\\Address.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:15:54.759Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-29T11:15:54.759Z"
             },
             {
               "$type": "Document",
@@ -135,8 +131,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-29T11:12:19.751Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-29T11:12:19.751Z"
             }
           ]
         }
