@@ -13,6 +13,5 @@ public class UserProfile
     public string LastName { get; set; } = string.Empty;
     public string Email { get; set; } = string.Empty;
 
-    // Наш вкладений об'єкт адреси
     public Address Location { get; set; } = new();
 }

@@ -7,26 +7,11 @@ class Program
 {
     static async Task Main(string[] args)
     {
-        // Ми більше не генеруємо і не записуємо нові дані, 
-        // адже вони вже збережені в базах з минулого запуску.
-        /*
-        Console.WriteLine("Generating 50,000 users...");
-        var users = DataGenerator.GenerateUsers(50000);
-        
-        var mongoInsertService = new MongoDbService();
-        await mongoInsertService.InsertUsersBulkAsync(users);
-        
-        var ravenInsertService = new RavenDbService();
-        ravenInsertService.InsertUsersBulk(users);
-        */
-
         Console.WriteLine("--- Query Performance Test (Auto-Indexing) ---");
 
-        // Шукаємо місто "Port" (Bogus часто використовує це слово в англійських назвах)
         string searchCity = "Port";
-        int iterations = 5; // Скільки разів виконати один і той самий запит
+        int iterations = 5; 
 
-        // --- Тестуємо MongoDB ---
         Console.WriteLine("\n[MongoDB] Starting search test...");
         var mongoService = new MongoDbService();
 
@@ -39,7 +24,6 @@ class Program
             Console.WriteLine($"Run {i}: {sw.ElapsedMilliseconds} ms (Found {results.Count} records)");
         }
 
-        // --- Тестуємо RavenDB ---
         Console.WriteLine("\n[RavenDB] Starting search test...");
         var ravenService = new RavenDbService();
 

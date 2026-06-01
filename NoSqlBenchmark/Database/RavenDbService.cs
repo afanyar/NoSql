@@ -9,35 +9,28 @@ public class RavenDbService
 
     public RavenDbService()
     {
-        // Налаштовуємо підключення до локальної RavenDB (стандартний порт 8080)
         _store = new DocumentStore
         {
             Urls = new[] { "http://localhost:8080" },
             Database = "BenchmarkDb"
         };
-        _store.Initialize(); // Обов'язковий крок для RavenDB
+        _store.Initialize(); 
     }
 
     public void InsertUsersBulk(List<UserProfile> users)
     {
-        // Відкриваємо спеціальний швидкісний потік для запису
         using var bulkInsert = _store.BulkInsert();
 
         foreach (var user in users)
         {
-            // Це не записує по одному, а накопичує в пам'яті і відправляє великими порціями
             bulkInsert.Store(user);
         }
-        // Коли блок using завершується, дані остаточно фіксуються в базі
     }
 
-    // Пошук за містом
     public List<UserProfile> SearchByCity(string city)
     {
-        // Відкриваємо сесію для читання даних
         using var session = _store.OpenSession();
 
-        // Використовуємо звичайний LINQ для пошуку
         return session.Query<UserProfile>()
                       .Where(u => u.Location.City == city)
                       .ToList();
