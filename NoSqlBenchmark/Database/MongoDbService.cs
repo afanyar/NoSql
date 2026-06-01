@@ -17,7 +17,6 @@ public class MongoDbService
     public async Task InsertUsersBulkAsync(List<UserProfile> users)
     {
         await _usersCollection.DeleteManyAsync(Builders<UserProfile>.Filter.Empty);
-
         await _usersCollection.InsertManyAsync(users);
     }
 }
